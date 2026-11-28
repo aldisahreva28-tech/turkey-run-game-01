@@ -15,15 +15,15 @@ cob on the way.
 ## How to play
 
 - **Goal:** reach the forest at 1,200 m to escape. If the farmer catches up
-with you, or you lose all 3 hearts, you are caught — and dinner is served.
+  with you, or you lose all 3 hearts, you are caught — and dinner is served.
 - **Jump:** `Space`, `↑`, `W`, or click/tap the game.
 - **Slide:** `↓`, `S`, or press-and-hold the lower half of the game.
 - **Shuffle:** `←` / `→` (or `A` / `D`) to step back or forward a little.
 - **Pause:** `P`. **Mute:** `M`. **Restart:** `R` (or the on-screen button).
 - **Scoring:** each metre and each corn cob adds points; golden corn is
-worth 50. Every stumble costs a heart, 25 points, and lets the farmer
-close in — run clean and he drifts back. A spotted warning (`!` over the
-farmer and "HE IS CLOSE!") tells you when he is near.
+  worth 50. Every stumble costs a heart, 25 points, and lets the farmer
+  close in — run clean and he drifts back. A spotted warning (`!` over the
+  farmer and "HE IS CLOSE!") tells you when he is near.
 
 The farmer chases, searches and corners: he starts 210 px behind, closes
 62 px on every hit, and grabs the turkey when the gap runs out. The run
@@ -34,7 +34,7 @@ gets faster and denser as the stages change — Farmyard (0 m), Cornfield
 
 - `screenshots/1-start.jpg` — title screen
 - `screenshots/2-play.jpg` — a run in play, with HUD (score, corn, distance,
-hearts, stage progress to the forest)
+  hearts, stage progress to the forest)
 - `screenshots/3-end.jpg` — the caught end screen, with restart
 
 All three are real renders of this game's own code, staged deterministically
